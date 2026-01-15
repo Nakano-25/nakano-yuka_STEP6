@@ -35,8 +35,8 @@ document.addEventListener("DOMContentLoaded", () => {
         });
     }
 
-
-    const changeBtn = document.getElementById("changeBtn");
+//querySelectorを用いた要素取得に変更
+    const changeBtn = document.querySelector("#changeBtn");
     const footer = document.querySelector("footer");
 
     if (changeBtn && footer) {
